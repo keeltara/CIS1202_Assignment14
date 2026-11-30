@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CIS1202_Assignment14/CIS1202_Assignment14.vcxproj" />
+</Solution>
